@@ -1,3 +1,8 @@
+data/otto-recommender-system*
+candidates/
+data/
+artifacts/
+submission.csv
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
